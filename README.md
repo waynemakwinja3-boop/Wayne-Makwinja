@@ -1,6 +1,6 @@
 # MacNet AI
 
-MacNet AI is a responsive learning website and installable PWA for learning about computers and software. Its chat assistant uses Google's Gemini API from the server; the API key is never sent to the browser.
+MacNet AI is Wayne Makwinja's project: a responsive learning website and installable PWA that helps people learn about computers and programming with Gemini AI assistance. The Gemini API key stays on the server and is never sent to the browser.
 
 ## Run locally
 
